@@ -1,0 +1,205 @@
+[{
+  "_id": {
+    "$oid": "6a0475ff55afbba705abc116"
+  },
+  "titulo": "Estudar MongoDB",
+  "status": "pendente",
+  "prioridade": "alta",
+  "tags": [
+    "estudo",
+    "tech"
+  ],
+  "criadaEm": {
+    "$date": "2026-05-13T13:00:47.512Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e0d"
+  },
+  "titulo": "Estudar MongoDB",
+  "descricao": "Aprender os conceitos básicos de NoSQL e CRUD",
+  "status": "pendente",
+  "prioridade": "alta",
+  "tags": [
+    "estudo",
+    "tech"
+  ],
+  "criadaEm": {
+    "$date": "2026-01-10T08:00:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-02-01T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e0e"
+  },
+  "titulo": "Criar estrutura do banco de dados",
+  "descricao": "Definir collections e documentos do projeto",
+  "status": "em_andamento",
+  "prioridade": "alta",
+  "tags": [
+    "planejamento",
+    "tech"
+  ],
+  "criadaEm": {
+    "$date": "2026-01-12T09:00:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-01-20T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e0f"
+  },
+  "titulo": "Revisar anotações da semana",
+  "descricao": "Reler os cadernos e resumos feitos durante a semana",
+  "status": "pendente",
+  "prioridade": "media",
+  "tags": [
+    "estudo",
+    "organização"
+  ],
+  "criadaEm": {
+    "$date": "2026-01-15T10:30:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-01-19T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e10"
+  },
+  "titulo": "Fazer compras do mês",
+  "descricao": "Comprar itens da lista no mercado",
+  "status": "concluida",
+  "prioridade": "media",
+  "tags": [
+    "pessoal",
+    "casa"
+  ],
+  "criadaEm": {
+    "$date": "2026-02-01T07:00:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-02-05T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e11"
+  },
+  "titulo": "Agendar consulta médica",
+  "descricao": "Ligar para o plano e marcar consulta de rotina",
+  "status": "pendente",
+  "prioridade": "alta",
+  "tags": [
+    "saúde",
+    "pessoal"
+  ],
+  "criadaEm": {
+    "$date": "2026-02-10T08:30:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-02-28T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e12"
+  },
+  "titulo": "Atualizar portfólio no GitHub",
+  "descricao": "Subir os projetos recentes e atualizar o README",
+  "status": "em_andamento",
+  "prioridade": "media",
+  "tags": [
+    "tech",
+    "carreira"
+  ],
+  "criadaEm": {
+    "$date": "2026-02-14T11:00:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-03-01T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e13"
+  },
+  "titulo": "Ler livro sobre Clean Code",
+  "descricao": "Avançar ao menos 3 capítulos do livro",
+  "status": "pendente",
+  "prioridade": "baixa",
+  "tags": [
+    "estudo",
+    "leitura"
+  ],
+  "criadaEm": {
+    "$date": "2026-03-01T09:00:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-04-01T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e14"
+  },
+  "titulo": "Organizar arquivos do computador",
+  "descricao": "Limpar downloads e organizar pastas de projetos",
+  "status": "concluida",
+  "prioridade": "baixa",
+  "tags": [
+    "organização",
+    "pessoal"
+  ],
+  "criadaEm": {
+    "$date": "2026-03-05T14:00:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-03-10T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e15"
+  },
+  "titulo": "Preparar apresentação do projeto",
+  "descricao": "Montar slides e ensaiar a apresentação para a equipe",
+  "status": "em_andamento",
+  "prioridade": "alta",
+  "tags": [
+    "trabalho",
+    "apresentação"
+  ],
+  "criadaEm": {
+    "$date": "2026-04-01T08:00:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-04-15T23:59:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a44b269b82288cd82e16"
+  },
+  "titulo": "Pagar contas do mês",
+  "descricao": "Verificar boletos e pagar água, luz e internet",
+  "status": "concluida",
+  "prioridade": "alta",
+  "tags": [
+    "financeiro",
+    "pessoal"
+  ],
+  "criadaEm": {
+    "$date": "2026-05-01T07:30:00.000Z"
+  },
+  "prazo": {
+    "$date": "2026-05-10T23:59:00.000Z"
+  }
+}]

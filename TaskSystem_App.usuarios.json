@@ -1,0 +1,50 @@
+[{
+  "_id": {
+    "$oid": "6a0467e855afbba705abc115"
+  },
+  "nome": "João Silva",
+  "email": "joao@email.com",
+  "criadoEm": {
+    "$date": "2026-05-13T12:00:40.894Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a462269b82288cd82e19"
+  },
+  "nome": "Maria Oliveira",
+  "email": "maria@email.com",
+  "criadoEm": {
+    "$date": "2026-01-15T09:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a462269b82288cd82e1a"
+  },
+  "nome": "Carlos Souza",
+  "email": "carlos@email.com",
+  "criadoEm": {
+    "$date": "2026-02-01T10:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a462269b82288cd82e1b"
+  },
+  "nome": "Ana Pereira",
+  "email": "ana@email.com",
+  "criadoEm": {
+    "$date": "2026-02-14T11:15:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a462269b82288cd82e1c"
+  },
+  "nome": "Lucas Ferreira",
+  "email": "lucas@email.com",
+  "criadoEm": {
+    "$date": "2026-03-05T07:45:00.000Z"
+  }
+}]

@@ -1,0 +1,42 @@
+Comandos executados no Mongo Shell, utilizados durante o desenvolvimento:
+
+//Criar o Banco
+use TaskSystem_App 
+
+
+//Inserir o Primeiro usuário
+db.users.insertOne({
+  nome: "João Silva",
+  email: "joao@email.com",
+  criadoEm: new Date()
+})
+
+//Inserir primeira tarefa
+db.tasks.insertOne({
+  titulo: "Estudar MongoDB",
+  status: "pendente",
+  prioridade: "alta",
+  tags: ["estudo", "tech"],
+  criadaEm: new Date()
+})
+
+//Filtro Tarefas Pendentes
+db.tasks.find({ status: "pendente" })
+
+//Atualizar registro de Task
+db.tasks.updateOne({"titulo":"Ler livro sobre Clean Code"},{$set:{"status":"alta"}})
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 0,
+  upsertedCount: 0
+}
+
+//Remover um documento
+db.series.deleteOne({"titulo":"Ler livro sobre Clean Code"})
+{ acknowledged: true, deletedCount: 0 }
+
+
+//Filtro com operador
+db.tasks.find({"tags":{$in:["estudo","tech"]}})

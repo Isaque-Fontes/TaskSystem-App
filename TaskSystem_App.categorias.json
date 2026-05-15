@@ -1,0 +1,50 @@
+[{
+  "_id": {
+    "$oid": "6a04a50c564db43cb5abc119"
+  },
+  "nome": "Trabalho",
+  "cor": "#FF5733",
+  "userId": {
+    "$oid": "6a04a50c564db43cb5abc114"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a50c564db43cb5abc11a"
+  },
+  "nome": "Estudos",
+  "cor": "#3498DB",
+  "userId": {
+    "$oid": "6a04a50c564db43cb5abc115"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a50c564db43cb5abc11b"
+  },
+  "nome": "Pessoal",
+  "cor": "#2ECC71",
+  "userId": {
+    "$oid": "6a04a50c564db43cb5abc116"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a50c564db43cb5abc11c"
+  },
+  "nome": "Saúde",
+  "cor": "#9B59B6",
+  "userId": {
+    "$oid": "6a04a50c564db43cb5abc117"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a04a50c564db43cb5abc11d"
+  },
+  "nome": "Financeiro",
+  "cor": "#F1C40F",
+  "userId": {
+    "$oid": "6a04a50c564db43cb5abc118"
+  }
+}]
